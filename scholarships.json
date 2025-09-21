@@ -1,0 +1,1970 @@
+[
+  {
+    "name": "Reliance Foundation Undergraduate Scholarships",
+    "provider": "Reliance Foundation",
+    "amount": "Up to Rs. 2 Lakhs over the duration of the degree programme",
+    "description": "Supports 5,000 meritorious students from all corners of India based on a merit-cum-means criteria for their first-year undergraduate college education in any stream. Aims to empower students to continue their studies without financial burden, become successful professionals, and contribute to India’s socio-economic development. Includes networking opportunities through an alumni network.",
+    "eligibility": "Resident Indian citizen, passed Standard 12th with minimum 60%, currently enrolled in the 1st year (academic year 2025-26) of a regular full-time undergraduate degree course in any stream in India. Household income under Rs. 15 Lakhs (preference given to under Rs. 2.5 Lakhs). Mandatory online Aptitude Test. Not eligible: Students in 2nd year or higher, students pursuing online/hybrid/remote/distance/non-regular modes, students who passed diploma after std. 10th, students pursuing 2-year & 6-year undergraduate degree courses, students who do not answer the mandatory aptitude test or are found cheating.",
+    "category": "General",
+    "level": "Undergraduate",
+    "application_deadline": "04-10-2025",
+    "official_website": "https://www.scholarships.reliancefoundation.org/UG_Scholarship.aspx",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": "Minimum 60% in Standard 12th",
+      "income_limit": "Household income < Rs. 15 Lakhs (preference given to < Rs. 2.5 Lakhs)",
+      "application_portal": "https://scholarshipportal.reliancefoundation.org/LoginScholar"
+    }
+  },
+  {
+    "name": "Reliance Foundation Postgraduate Scholarships",
+    "provider": "Reliance Foundation",
+    "amount": "Not stated",
+    "description": "Aims to nurture a new generation of scientists, technologists, and changemakers who will lead India towards Viksit Bharat by 2047. Supports young innovators in fields like AI, clean energy, biotechnology, and advanced manufacturing.",
+    "eligibility": "Resident Indian citizen, passed the GATE Examination with a score of 550-1000 OR secured an Undergraduate CGPA of 7.5 or above (or percentage normalised to CGPA). Must be pursuing postgraduate studies in India.",
+    "category": "General",
+    "level": "Postgraduate",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.scholarships.reliancefoundation.org/PG_Scholarship.aspx",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": "GATE score 550-1000 OR Undergraduate CGPA 7.5 or above (or % normalised to CGPA)",
+      "income_limit": null,
+      "application_portal": "https://scholarshipportal.reliancefoundation.org/LoginScholar"
+    }
+  },
+  {
+    "name": "National Overseas Scholarship for Scheduled Castes, De-notified Nomadic & Semi-Nomadic Tribes, Landless Agricultural Labourers and Traditional Artisans",
+    "provider": "Ministry of Social Justice and Empowerment, Government of India",
+    "amount": "Not stated",
+    "description": "Scholarship for eligible communities to pursue higher studies abroad.",
+    "eligibility": "Scheduled Castes, De-notified Nomadic & Semi-Nomadic Tribes, Landless Agricultural Labourers and Traditional Artisans.",
+    "category": "Diversity, Overseas",
+    "level": "Postgraduate, PhD",
+    "application_deadline": "Not stated",
+    "official_website": "https://socialjustice.gov.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Azim Premji Scholarship",
+    "provider": "Azim Premji Foundation",
+    "amount": "Not stated",
+    "description": "Scholarship from Azim Premji Foundation.",
+    "eligibility": "Not stated",
+    "category": "General",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://azimpremjifoundation.org/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "IndiaAI Fellowship",
+    "provider": "IndiaAI (Government of India)",
+    "amount": "Not stated",
+    "description": "Fellowships for UG, PG, and PhD students from recognized institutes pursuing AI/ML or allied projects.",
+    "eligibility": "UG, PG, and PhD students from recognized institutes pursuing AI/ML or allied projects.",
+    "category": "Research, STEM",
+    "level": "Undergraduate, Postgraduate, PhD",
+    "application_deadline": "Not stated",
+    "official_website": "https://fellowship.indiaai.gov.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://fellowship.indiaai.gov.in/login"
+    }
+  },
+  {
+    "name": "Equal Opportunity Scholarship Program",
+    "provider": "NITK Surathkal",
+    "amount": "Not stated",
+    "description": "Scholarship program promoting equal opportunity for students.",
+    "eligibility": "Not stated (likely for NITK students)",
+    "category": "Equity",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.nitk.ac.in/Scholarships",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Govt. of Tamil Nadu - Directorate of BC/ MBC & DNC Welfare Scholarships",
+    "provider": "Government of Tamil Nadu",
+    "amount": "Not stated",
+    "description": "Scholarships for Backward Classes (BC), Most Backward Classes (MBC), and Denotified Communities (DNC) students from Tamil Nadu.",
+    "eligibility": "Students from BC/MBC/DNC communities, residents of Tamil Nadu.",
+    "category": "Diversity, State-specific",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://bcmbcw.tn.gov.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Boeing Scholarship",
+    "provider": "Boeing",
+    "amount": "Not stated",
+    "description": "Scholarship from Boeing.",
+    "eligibility": "Not stated",
+    "category": "STEM",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.boeing.com/company/social-engagement/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Uttarakhand State Resident Students Scholarship",
+    "provider": "Government of Uttarakhand",
+    "amount": "Rs. 50,000/-",
+    "description": "Scholarship for students who are residents of Uttarakhand.",
+    "eligibility": "Uttarakhand state resident students.",
+    "category": "State-specific",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://socialwelfare.uk.gov.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "PM YASASVI Scholarship",
+    "provider": "Ministry of Social Justice and Empowerment, Government of India",
+    "amount": "Not stated",
+    "description": "Scholarship for OBC, EBC, and DNT students.",
+    "eligibility": "OBC / EBC / DNT students.",
+    "category": "Diversity",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://yasasvi.nta.ac.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "TVS Cheema Scholarship",
+    "provider": "TVS",
+    "amount": "Not stated",
+    "description": "Scholarship for undergraduate students from TVS.",
+    "eligibility": "Undergraduate students.",
+    "category": "General",
+    "level": "Undergraduate",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.tvsmotor.com/csr",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "NSP Scholarship for SC-ST Students",
+    "provider": "Government of India (National Scholarship Portal)",
+    "amount": "Not stated",
+    "description": "Scholarship for SC-ST students through the National Scholarship Portal.",
+    "eligibility": "SC-ST students.",
+    "category": "Diversity",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://scholarships.gov.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://scholarships.gov.in/"
+    }
+  },
+  {
+    "name": "Humboldt Fellowship",
+    "provider": "Alexander von Humboldt Foundation",
+    "amount": "Not stated",
+    "description": "Post-doctoral fellowship for researchers.",
+    "eligibility": "Post-doctoral researchers.",
+    "category": "Research, Overseas",
+    "level": "Post-doctoral",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.humboldt-foundation.de/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "TCS Research Scholar Program",
+    "provider": "Tata Consultancy Services (TCS)",
+    "amount": "Rs. 91,000 per month",
+    "description": "Scholarship for PhD first-year students.",
+    "eligibility": "PhD first-year students.",
+    "category": "Research, STEM",
+    "level": "PhD",
+    "application_deadline": "22-03-2025",
+    "official_website": "https://www.tcs.com/careers/tcs-research-scholar-program",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Institute Merit Cum Means Scholarship for B.Tech. students",
+    "provider": "NITK Surathkal",
+    "amount": "Not stated",
+    "description": "Merit-cum-means scholarship for B.Tech. students at NITK.",
+    "eligibility": "B.Tech. students at NITK.",
+    "category": "Merit-cum-means",
+    "level": "Undergraduate",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.nitk.ac.in/Scholarships",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Pradeep Gundappa Scholarship for Mechanical B.Tech. students",
+    "provider": "Not stated",
+    "amount": "Not stated",
+    "description": "Scholarship for B.Tech. Mechanical Engineering students at NITK.",
+    "eligibility": "B.Tech. Mechanical Engineering students at NITK.",
+    "category": "Branch-specific",
+    "level": "Undergraduate",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.nitk.ac.in/Scholarships",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "1972 Batch Alumni Scholarship",
+    "provider": "NITK 1972 Batch Alumni",
+    "amount": "Not stated",
+    "description": "Scholarship funded by the 1972 batch alumni for NITK students.",
+    "eligibility": "NITK students.",
+    "category": "Alumni-funded",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.nitk.ac.in/Scholarships",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Vijayakala T D Scholarship for E&E Branch",
+    "provider": "Not stated",
+    "amount": "Not stated",
+    "description": "Scholarship for students in the Electrical & Electronics (E&E) branch at NITK.",
+    "eligibility": "Students in E&E branch at NITK.",
+    "category": "Branch-specific",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.nitk.ac.in/Scholarships",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "B R Samaga Scholarship for Second Year B.Tech. students",
+    "provider": "Not stated",
+    "amount": "Not stated",
+    "description": "Scholarship for second-year B.Tech. students at NITK.",
+    "eligibility": "Second year B.Tech. students at NITK.",
+    "category": "General",
+    "level": "Undergraduate (Second Year B.Tech)",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.nitk.ac.in/Scholarships",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Veeramma Rajashekaraiah Scholarship for Second Year B.Tech. students",
+    "provider": "Not stated",
+    "amount": "Not stated",
+    "description": "Scholarship for second-year B.Tech. students at NITK.",
+    "eligibility": "Second year B.Tech. students at NITK.",
+    "category": "General",
+    "level": "Undergraduate (Second Year B.Tech)",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.nitk.ac.in/Scholarships",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Financial Assistance for SC/ST Students (NITK)",
+    "provider": "NITK Surathkal",
+    "amount": "Not stated",
+    "description": "Financial assistance specifically for SC/ST students at NITK.",
+    "eligibility": "SC/ST students at NITK.",
+    "category": "Diversity",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.nitk.ac.in/Scholarships",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Kotak Kanya Scholarship",
+    "provider": "Kotak Education Foundation",
+    "amount": "Rs. 1,50,000",
+    "description": "Scholarship for girl students.",
+    "eligibility": "Girl students.",
+    "category": "Gender-specific",
+    "level": "Not stated",
+    "application_deadline": "30-09-2024",
+    "official_website": "https://www.kotakeducation.org/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://www.b4s.in/a/em_"
+    }
+  },
+  {
+    "name": "Tamil Nadu Government Scholarship for BC, MBC & DNC communities (for students in IIT, IIM, NIT, IIIT & Central Universities)",
+    "provider": "Government of Tamil Nadu",
+    "amount": "Not stated",
+    "description": "Scholarship for students from BC, MBC & DNC communities studying in premier institutions like IIT, IIM, NIT, IIIT & Central Universities.",
+    "eligibility": "Students from BC, MBC & DNC communities, residents of Tamil Nadu, studying in IIT, IIM, NIT, IIIT & Central Universities.",
+    "category": "Diversity, State-specific",
+    "level": "Undergraduate, Postgraduate",
+    "application_deadline": "15-12-2024",
+    "official_website": "https://bcmbcw.tn.gov.in/",
+    "requirements": {
+      "documents": [
+        "Intimation",
+        "Circular",
+        "Cover Letter",
+        "Application (Freshers)",
+        "Application (Renewal)"
+      ],
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Dr. A. P. J. Abdul Kalam Young Research Fellowship",
+    "provider": "Dr. A. P. J. Abdul Kalam Research Foundation",
+    "amount": "Not stated",
+    "description": "Research fellowship for UG, PG, and PhD students.",
+    "eligibility": "UG, PG, PhD students.",
+    "category": "Research",
+    "level": "Undergraduate, Postgraduate, PhD",
+    "application_deadline": "16-01-2025",
+    "official_website": "https://www.drkalamfellowship.com/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://www.drkalamfellowship.com/"
+    }
+  },
+  {
+    "name": "ONGC Merit Scholarship",
+    "provider": "Oil and Natural Gas Corporation (ONGC)",
+    "amount": "Not stated",
+    "description": "Merit scholarship from ONGC.",
+    "eligibility": "Not stated",
+    "category": "Merit, STEM",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.ongcindia.com/csr",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Harshita Chaturvedi Merit Cum Means Scholarship",
+    "provider": "Not stated",
+    "amount": "Not stated",
+    "description": "Merit-cum-means scholarship for B.Tech. students from EWS and PWD categories at NITK.",
+    "eligibility": "1st to 4th year B.Tech. students at NITK, EWS and PWD categories.",
+    "category": "Merit-cum-means, Diversity",
+    "level": "Undergraduate (B.Tech)",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.nitk.ac.in/Scholarships",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "OBC Scholarship for Karnataka State",
+    "provider": "Government of Karnataka",
+    "amount": "Not stated",
+    "description": "Scholarship for OBC students who are residents of Karnataka.",
+    "eligibility": "OBC students, residents of Karnataka.",
+    "category": "Diversity, State-specific",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://backwardclasses.kar.nic.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Foundation For Excellence India Trust Scholarship Program",
+    "provider": "Foundation For Excellence India Trust (FFE)",
+    "amount": "Not stated",
+    "description": "Scholarship program from FFE.",
+    "eligibility": "Not stated",
+    "category": "Merit-cum-means",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://ffe.org/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Infosys Foundation STEM Stars Scholarship",
+    "provider": "Infosys Foundation",
+    "amount": "Rs. 1,00,000",
+    "description": "Scholarship for female students in STEM fields.",
+    "eligibility": "Female students, STEM fields.",
+    "category": "Gender-specific, STEM",
+    "level": "Not stated",
+    "application_deadline": "30-09-2024",
+    "official_website": "https://www.infosys.com/infosys-foundation.html",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "United Way Hyderabad Scholarship",
+    "provider": "United Way Hyderabad",
+    "amount": "Rs. 26,200",
+    "description": "Scholarship from United Way Hyderabad.",
+    "eligibility": "Not stated",
+    "category": "General",
+    "level": "Not stated",
+    "application_deadline": "21-09-2024",
+    "official_website": "https://www.unitedwayhyderabad.org/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://www.unitedwayhyderabad.org/"
+    }
+  },
+  {
+    "name": "Adani Gyan Jyoti Scholarship",
+    "provider": "Adani Foundation",
+    "amount": "Rs. 3,50,000",
+    "description": "Scholarship for undergraduate students.",
+    "eligibility": "Undergraduate students.",
+    "category": "General",
+    "level": "Undergraduate",
+    "application_deadline": "07-10-2024",
+    "official_website": "https://www.adanifoundation.org/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "http://www.b4s.in/a/em_"
+    }
+  },
+  {
+    "name": "O.P. Jindal Engineering & Management Scholarships (OPJEMS)",
+    "provider": "O.P. Jindal Group",
+    "amount": "Not stated",
+    "description": "Scholarship for engineering and management students.",
+    "eligibility": "Engineering & Management students.",
+    "category": "STEM, Management",
+    "level": "Undergraduate, Postgraduate",
+    "application_deadline": "17-09-2024",
+    "official_website": "https://www.opjems.com/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "National Fellowship for ST Ph.D. Students",
+    "provider": "Ministry of Tribal Affairs, Government of India",
+    "amount": "Not stated",
+    "description": "Fellowship for Scheduled Tribe (ST) PhD students.",
+    "eligibility": "ST PhD students.",
+    "category": "Diversity, Research",
+    "level": "PhD",
+    "application_deadline": "Not stated",
+    "official_website": "https://tribal.nic.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Boeing CSR Grants Scholarship (for NITK Students)",
+    "provider": "Boeing",
+    "amount": "Not stated",
+    "description": "Scholarship under Boeing's CSR initiative, exclusively for NITK students.",
+    "eligibility": "NITK students.",
+    "category": "Corporate, STEM",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.boeing.com/company/social-engagement/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Boeing CSR Grants Scholarship for PWD Students",
+    "provider": "Boeing",
+    "amount": "Not stated",
+    "description": "Scholarship under Boeing's CSR initiative, specifically for PWD (Persons with Disabilities) students.",
+    "eligibility": "PWD students.",
+    "category": "Corporate, Diversity (PWD), STEM",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.nitk.ac.in/scholarships-under-boeing-csr-grants-2024-25-for-pwd-students",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Bharti Airtel Scholarship",
+    "provider": "Bharti Airtel",
+    "amount": "Not stated",
+    "description": "4-year scholarship support for NIT students.",
+    "eligibility": "NIT students.",
+    "category": "Corporate",
+    "level": "Undergraduate",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.airtel.in/csr",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Swami Dayanand Scholarship",
+    "provider": "Swami Dayanand Education Foundation",
+    "amount": "Not stated",
+    "description": "Scholarship from Swami Dayanand Education Foundation.",
+    "eligibility": "Not stated",
+    "category": "Merit-cum-means",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.swamidayanand.org/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "C-DOT Scholarship for PhD Students",
+    "provider": "Centre for Development of Telematics (C-DOT)",
+    "amount": "Not stated",
+    "description": "Scholarship for PhD students from C-DOT.",
+    "eligibility": "PhD students.",
+    "category": "Research, STEM",
+    "level": "PhD",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.cdot.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "IGSTC Industrial Fellowship",
+    "provider": "Indo-German Science & Technology Centre (IGSTC)",
+    "amount": "Not stated",
+    "description": "Industrial fellowship for PhD and Post-doctoral fellows.",
+    "eligibility": "PhD & Post-doctoral fellows.",
+    "category": "Research, Overseas",
+    "level": "PhD, Post-doctoral",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.igstc.org/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Prize Money for SC/ST Students (Mangalore City Corporation)",
+    "provider": "Mangalore City Corporation",
+    "amount": "Not stated",
+    "description": "Prize money for SC/ST students residing in Mangalore city corporation limits.",
+    "eligibility": "SC/ST students residing in Mangalore city corporation.",
+    "category": "Diversity, Local-specific",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://mangalurucity.mrc.gov.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Tamil Nadu State Scholarship",
+    "provider": "Government of Tamil Nadu",
+    "amount": "Not stated",
+    "description": "General state scholarship for Tamil Nadu residents.",
+    "eligibility": "Residents of Tamil Nadu.",
+    "category": "State-specific",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.tn.gov.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Minority Scholarship for Karnataka",
+    "provider": "Government of Karnataka",
+    "amount": "Not stated",
+    "description": "Scholarship for minority students who are residents of Karnataka.",
+    "eligibility": "Minority students, residents of Karnataka.",
+    "category": "Diversity, State-specific",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://gokdom.kar.nic.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Narotam Sekhsaria Foundation PG Scholarships",
+    "provider": "Narotam Sekhsaria Foundation",
+    "amount": "Not stated",
+    "description": "Postgraduate scholarships, often for studies abroad.",
+    "eligibility": "Postgraduate students.",
+    "category": "Overseas, Postgraduate",
+    "level": "Postgraduate",
+    "application_deadline": "Not stated",
+    "official_website": "https://nsfoundation.co.in/",
+    "requirements": {
+      "documents": [
+        "NSF PG Scholarship Poster"
+      ],
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Karnataka State PhD First Year Scholarship",
+    "provider": "Government of Karnataka",
+    "amount": "Not stated",
+    "description": "Scholarship for first-year PhD students who are residents of Karnataka.",
+    "eligibility": "First-year PhD students, residents of Karnataka.",
+    "category": "State-specific, Research",
+    "level": "PhD (First Year)",
+    "application_deadline": "Not stated",
+    "official_website": "https://highereducation.karnataka.gov.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Lotus Petal Foundation Scholarship",
+    "provider": "Lotus Petal Foundation",
+    "amount": "Not stated",
+    "description": "Scholarship from Lotus Petal Foundation.",
+    "eligibility": "Not stated",
+    "category": "General",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.lotuspetalfoundation.org/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Karnataka State Post-Matric and Merit-cum-Means Scholarship",
+    "provider": "Government of Karnataka",
+    "amount": "Not stated",
+    "description": "Post-matric and merit-cum-means scholarship for Karnataka residents.",
+    "eligibility": "Residents of Karnataka, post-matric students.",
+    "category": "State-specific, Merit-cum-means",
+    "level": "Undergraduate, Postgraduate",
+    "application_deadline": "Not stated",
+    "official_website": "https://scholarships.gov.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Visvesvaraya PhD Scheme",
+    "provider": "Ministry of Electronics & Information Technology (MeitY), Government of India",
+    "amount": "Not stated",
+    "description": "PhD scheme to promote research in Electronics & IT.",
+    "eligibility": "PhD students in Electronics & IT.",
+    "category": "Research, STEM",
+    "level": "PhD",
+    "application_deadline": "Not stated",
+    "official_website": "https://phd.gov.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": null
+    }
+  },
+  {
+    "name": "Azim Premji Scholarship 2025",
+    "provider": "Azim Premji Foundation",
+    "amount": "₹ 30,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Diploma, Engineering, Bachelors",
+    "application_deadline": "31-01-2025",
+    "official_website": "https://azimpremjifoundation.org/",
+    "requirements": null
+  },
+  {
+    "name": "Reliance Foundation Scholarship 2025",
+    "provider": "Reliance Foundation",
+    "amount": "₹ 6,00,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Bachelors, Masters",
+    "application_deadline": "04-10-2025",
+    "official_website": "https://www.reliancefoundation.org/scholarships",
+    "requirements": null
+  },
+  {
+    "name": "Prof Ghanashyam Dash Scholarship 2025",
+    "provider": "Bansidhar & ILA Panda Foundation",
+    "amount": "₹ 1,50,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Medical, Bachelors, Masters",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://www.bipf.org.in/scholarships/",
+    "requirements": null
+  },
+  {
+    "name": "Al Fathiya Foundation Scholarship 2025",
+    "provider": "Al Fathiya Foundation",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Bachelors, Masters",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://alfathiyafoundation.org/",
+    "requirements": null
+  },
+  {
+    "name": "Bhumi Cognizant Scholarship 2025",
+    "provider": "Bhumi in collaboration with Cognizant Technology Solutions India Private Limited",
+    "amount": "₹ 50,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 11, Class 12, ITI, Diploma, Engineering, Bachelors",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://bhumi.ngo/",
+    "requirements": null
+  },
+  {
+    "name": "Kalvikaram Scholarship 2025",
+    "provider": "LMES Foundation",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Medical, Bachelors",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://lmesfoundation.org/",
+    "requirements": null
+  },
+  {
+    "name": "LIC Golden Jubilee Scholarship 2025",
+    "provider": "LIC Golden Jubilee Foundation",
+    "amount": "₹ 40,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 11, Class 12, ITI, Diploma, Engineering, Medical, Bachelors",
+    "application_deadline": "22-09-2025",
+    "official_website": "https://www.licindia.in/get-in-touch/lic-golden-jubilee-foundation/scholarship",
+    "requirements": null
+  },
+  {
+    "name": "DRiV Scholarship 2025",
+    "provider": "Lotus Petal Foundation",
+    "amount": "₹ 46,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Medical, Bachelors",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://lotuspetaleducation.org/",
+    "requirements": null
+  },
+  {
+    "name": "Kiran Girls Scholarship 2025",
+    "provider": "Persistent Foundation",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://www.persistent.com/about/persistent-foundation/",
+    "requirements": null
+  },
+  {
+    "name": "IDFC FIRST Bank Engineering Scholarship 2025",
+    "provider": "IDFC FIRST Bank",
+    "amount": "₹ 1,00,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://www.idfcfirstbank.com/csr/education",
+    "requirements": null
+  },
+  {
+    "name": "Hamdard Education Society Loan Scholarship 2025",
+    "provider": "Hamdard National Foundation",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 7 to 9, Class 10, Class 11, Class 12, Engineering, Bachelors, Professional courses",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://hamdardfoundation.org/",
+    "requirements": null
+  },
+  {
+    "name": "Shri Paragbhai Desai Wagh Bakri Fresh Scholarship 2025",
+    "provider": "Shri Paragbhai Desai Wagh Bakri Foundation",
+    "amount": "₹ 75,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Diploma, Engineering, Medical, Bachelors",
+    "application_deadline": "02-10-2025",
+    "official_website": "https://waghbakrifoundation.org/",
+    "requirements": null
+  },
+  {
+    "name": "LIC HFL Vidyadhan Scholarship 2025",
+    "provider": "LIC Housing Finance Ltd",
+    "amount": "₹ 25,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 11, Class 12, Engineering, Bachelors, Masters",
+    "application_deadline": "15-10-2025",
+    "official_website": "https://www.lichousing.com/csr-activities",
+    "requirements": null
+  },
+  {
+    "name": "North American Jat Charities Fresh And Renewal Scholarship 2025",
+    "provider": "North American Jat Charities, Inc.",
+    "amount": "₹ 30,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 11, Class 12, Engineering, Bachelors",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://www.najcharities.org/",
+    "requirements": null
+  },
+  {
+    "name": "NSDL Shiksha Sahyog Scholarship 2025",
+    "provider": "National Securities Depository Ltd.",
+    "amount": "₹ 12,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 11, Class 12, Diploma, Bachelors, Masters",
+    "application_deadline": "01-10-2025",
+    "official_website": "https://nsdl.co.in/csr.php",
+    "requirements": null
+  },
+  {
+    "name": "Shri Paragbhai Desai Wagh Bakri Renewal Scholarship 2025",
+    "provider": "Wagh Foundation",
+    "amount": "₹ 75,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Diploma, Engineering, Medical, Bachelors",
+    "application_deadline": "01-10-2025",
+    "official_website": "https://waghbakrifoundation.org/",
+    "requirements": null
+  },
+  {
+    "name": "SCORE National Level Scholarship And Talent Search Exam 2025",
+    "provider": "Sri Chaitanya Educational Institutions",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 1 to 6, Class 7 to 9, Class 10, Class 11",
+    "application_deadline": "20-09-2025",
+    "official_website": "https://srichaitanya.net/",
+    "requirements": null
+  },
+  {
+    "name": "Baba Gurbachan Singh Scholarship 2025",
+    "provider": "Sant Nirankari Charitable Foundation",
+    "amount": "₹ 50,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Diploma, Engineering, Medical, Bachelors, Masters",
+    "application_deadline": "30-11-2025",
+    "official_website": "https://www.nirankarifoundation.org/",
+    "requirements": null
+  },
+  {
+    "name": "Alhikmah Foundation Scholarship 2025",
+    "provider": "Alhikmah Foundation",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 11, Class 12, Engineering, Medical, Bachelors, Masters",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://alhikmahfoundation.org/",
+    "requirements": null
+  },
+  {
+    "name": "Max Medical Scholarship 2025",
+    "provider": "Max Healthcare Foundation",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Medical",
+    "application_deadline": "31-12-2025",
+    "official_website": "https://www.maxhealthcare.in/about-us/max-healthcare-foundation",
+    "requirements": null
+  },
+  {
+    "name": "Siemens Scholarship 2025",
+    "provider": "Siemens Company",
+    "amount": "Tuition Fees",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering",
+    "application_deadline": "15-10-2025",
+    "official_website": "https://www.siemens.com/in/en/company/sustainability/siemens-scholarship-program.html",
+    "requirements": null
+  },
+  {
+    "name": "RBL Bank Shiksha Fresh Scholarship 2025",
+    "provider": "RBL Bank",
+    "amount": "₹ 20,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Bachelors",
+    "application_deadline": "26-09-2025",
+    "official_website": "https://www.rblbank.com/csr",
+    "requirements": null
+  },
+  {
+    "name": "Kanthari Scholarship For Social Change 2026",
+    "provider": "Braille Without Borders Charitable Trust",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Social Change",
+    "level": "All",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://www.kanthari.org/",
+    "requirements": null
+  },
+  {
+    "name": "Vidyadhan Rajasthan 11th Scholarship 2025",
+    "provider": "Sarojini Damodaran Foundation",
+    "amount": "₹ 10,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 11",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://www.vidyadhan.org/",
+    "requirements": null
+  },
+  {
+    "name": "Rajasthan Neemuch And Mandsaur Degree Scholarship 2025",
+    "provider": "Sarojini Damodaran Foundation",
+    "amount": "₹ 75,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Bachelors",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://www.vidyadhan.org/",
+    "requirements": null
+  },
+  {
+    "name": "TMB Foundation Scholarship 2025",
+    "provider": "TMB Foundation",
+    "amount": "₹ 25,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Bachelors",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://www.tmb.in/csr-activities.html",
+    "requirements": null
+  },
+  {
+    "name": "Amazon Future Engineer Scholarship For Girls 2025",
+    "provider": "Amazon With FFE",
+    "amount": "₹ 50,000",
+    "description": "Not stated",
+    "eligibility": "For Girls",
+    "category": "Academic",
+    "level": "Engineering",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://www.amazonfutureengineer.com/india",
+    "requirements": null
+  },
+  {
+    "name": "Hiphop Tamizha Foundation Anbu scholarship 2025",
+    "provider": "Hiphop Tamizha Foundation",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Bachelors",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://hiphoptamizhafoundation.org/",
+    "requirements": null
+  },
+  {
+    "name": "Swami Dayanand Scholarship 2025",
+    "provider": "Swami Dayanand Education Foundation",
+    "amount": "₹ 50,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Diploma, Engineering, Medical, Bachelors, Others",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://www.swamidayanand.org/",
+    "requirements": null
+  },
+  {
+    "name": "Sashakt Bharat Scholarship 2025",
+    "provider": "Ladli Foundation",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Bachelors",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://ladlifoundation.com/",
+    "requirements": null
+  },
+  {
+    "name": "Ishan Uday Special Scholarship Scheme For NER 2025",
+    "provider": "University Grants Commission (UGC)",
+    "amount": "8,000/Month",
+    "description": "Not stated",
+    "eligibility": "For students from North Eastern Region (NER)",
+    "category": "Academic",
+    "level": "Engineering, Bachelors",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://ugc.ac.in/ugc_schemes/",
+    "requirements": null
+  },
+  {
+    "name": "National Scholarship For Postgraduate Studies 2025",
+    "provider": "University Grants Commission (UGC)",
+    "amount": "15,000/Month",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Masters",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://ugc.ac.in/ugc_schemes/",
+    "requirements": null
+  },
+  {
+    "name": "H H Shirmad Sukrateendra Tirtha Swamiji Scholarship 2025",
+    "provider": "GSB Seva Mandal",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "All",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://gsbsevamandal.org/",
+    "requirements": null
+  },
+  {
+    "name": "PM USP Special Scholarship 2025",
+    "provider": "All India Council for Technical Education (AICTE)",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://www.aicte-india.org/",
+    "requirements": null
+  },
+  {
+    "name": "NIF Translation Fellowship 2025",
+    "provider": "The New India Foundation (NIF)",
+    "amount": "₹ 6,00,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "All",
+    "application_deadline": "31-12-2025",
+    "official_website": "https://www.newindiafoundation.org/",
+    "requirements": null
+  },
+  {
+    "name": "Help The Blind Foundation Scholarship 2025",
+    "provider": "Help The Blind Foundation",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "For Blind students",
+    "category": "Academic",
+    "level": "All",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://helptheblindfoundation.org/",
+    "requirements": null
+  },
+  {
+    "name": "Vahani Scholarship 2025",
+    "provider": "Vahani Trust",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Medical, Bachelors",
+    "application_deadline": "01-11-2025",
+    "official_website": "https://vahani.org/",
+    "requirements": null
+  },
+  {
+    "name": "NSP Scholarship For Top Class Education For Students With Disabilities 2025",
+    "provider": "Government Of India",
+    "amount": "₹ 1,90,000",
+    "description": "Not stated",
+    "eligibility": "For Students With Disabilities",
+    "category": "Academic",
+    "level": "Diploma, Engineering, Medical, Bachelors, Masters",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://scholarships.gov.in/",
+    "requirements": null
+  },
+  {
+    "name": "Redington Foundation Sahayog Scholarship 2025",
+    "provider": "Redington Foundation",
+    "amount": "₹ 15,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Bachelors",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://redingtonfoundation.org/",
+    "requirements": null
+  },
+  {
+    "name": "NorthSouth India Scholarship Fresh And Renewal 2025",
+    "provider": "North South Foundation (NSF)",
+    "amount": "₹ 30,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Diploma, Engineering, Medical, Bachelors, Others",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://www.northsouth.org/",
+    "requirements": null
+  },
+  {
+    "name": "Snehapoorvam Scholarship 2025",
+    "provider": "KSSM Kerala Social Security mission",
+    "amount": "₹ 10,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 1 to 6, Class 7 to 9, Class 10, Class 11, Class 12, Bachelors, Professional courses",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://kssm.ikm.in/",
+    "requirements": null
+  },
+  {
+    "name": "Ruma Devi Sudgi Devi Akshara Scholarship 2025",
+    "provider": "Ruma Devi Foundation",
+    "amount": "₹ 1,00,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "All",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://rumadevifoundation.org/",
+    "requirements": null
+  },
+  {
+    "name": "Lila Poonawalla Foundation Scholarship 2025",
+    "provider": "Lila Poonawalla Foundation",
+    "amount": "₹ 80,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Bachelors, Masters",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://www.lilapoonawallafoundation.com/",
+    "requirements": null
+  },
+  {
+    "name": "Prime Ministers Scholarship Scheme For Wards Of States Or UTs Police Personnel 2025",
+    "provider": "Government of India",
+    "amount": "3,000/Month",
+    "description": "Not stated",
+    "eligibility": "For Wards Of States Or UTs Police Personnel",
+    "category": "Academic",
+    "level": "Engineering, Medical, Bachelors, Masters",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://scholarships.gov.in/",
+    "requirements": null
+  },
+  {
+    "name": "NEC Merit Scholarship For Students Of NER 2025",
+    "provider": "North Eastern Council (NEC)",
+    "amount": "₹ 30,000",
+    "description": "Not stated",
+    "eligibility": "For Students Of North Eastern Region (NER)",
+    "category": "Academic",
+    "level": "Diploma, Engineering, Bachelors, Masters, PHD",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://necouncil.gov.in/",
+    "requirements": null
+  },
+  {
+    "name": "National Higher Education Scholarship 2025 For ST Students",
+    "provider": "The Ministry of Tribal Affairs, Government of India",
+    "amount": "35000/Month",
+    "description": "Not stated",
+    "eligibility": "For ST Students",
+    "category": "Academic",
+    "level": "Masters, PHD",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://tribal.nic.in/",
+    "requirements": null
+  },
+  {
+    "name": "PM Yasasvi Central Sector Scheme Of Top Class Education 2025",
+    "provider": "The Ministry of Social Justice and Empowerment, India",
+    "amount": "₹ 3,72,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Bachelors, Masters, Aviation",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://socialjustice.gov.in/",
+    "requirements": null
+  },
+  {
+    "name": "Nirankari Rajmata Scholarship 2025",
+    "provider": "Sant Nirankari Charitable Foundation",
+    "amount": "₹ 75,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Medical, Bachelors, Masters, Professional courses",
+    "application_deadline": "30-11-2025",
+    "official_website": "https://www.nirankarifoundation.org/",
+    "requirements": null
+  },
+  {
+    "name": "Swanath Scholarship 2025",
+    "provider": "All India Council for Technical Education (AICTE)",
+    "amount": "₹ 50,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Diploma, Engineering, Bachelors",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://www.aicte-india.org/",
+    "requirements": null
+  },
+  {
+    "name": "Minority Welfare Department Karnataka Fee Reimbursement Scheme 2025",
+    "provider": "The Department of Minority Welfare, Karnataka",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 11, Class 12, ITI, Diploma, Engineering, Bachelors, Masters",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://dom.karnataka.gov.in/",
+    "requirements": null
+  },
+  {
+    "name": "PM Scholarship 2025",
+    "provider": "The Ministry of Railways, India",
+    "amount": "3000/Month",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Medical",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://indianrailways.gov.in/railwayboard/view_section.jsp?lang=0&id=0,1,304,366,537",
+    "requirements": null
+  },
+  {
+    "name": "SSP Pre Matric Scholarship 2025",
+    "provider": "Government Of Karnataka",
+    "amount": "₹ 3,500",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 1 to 6, Class 7 to 9",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://ssp.karnataka.gov.in/",
+    "requirements": null
+  },
+  {
+    "name": "ALLENs Talent Encouragement Scholarship Exam 2026",
+    "provider": "TallentEX",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 1 to 6, Class 7 to 9, Class 10",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://www.tallentex.com/",
+    "requirements": null
+  },
+  {
+    "name": "AICTE Pragati Scholarship 2025",
+    "provider": "All India Council for Technical Education (AICTE), Government of India",
+    "amount": "₹ 50,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Diploma, Engineering, Bachelors",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://www.aicte-india.org/",
+    "requirements": null
+  },
+  {
+    "name": "Post Matric Scholarship For The the Wards Of Beedi LSDM Workers 2025",
+    "provider": "The Ministry of Labour, Government of India",
+    "amount": "₹ 25,000",
+    "description": "Not stated",
+    "eligibility": "For Wards Of Beedi LSDM Workers",
+    "category": "Academic",
+    "level": "Class 11, Class 12, Diploma, Engineering, Bachelors, Masters",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://labour.gov.in/",
+    "requirements": null
+  },
+  {
+    "name": "AICTE Saksham Scholarship 2025",
+    "provider": "All India Council for Technical Education (AICTE), Government of India",
+    "amount": "₹ 50,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Diploma, Engineering, Bachelors",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://www.aicte-india.org/",
+    "requirements": null
+  },
+  {
+    "name": "Central Sector Scholarship Of Top Class Education For SC Students 2025",
+    "provider": "Government Of India",
+    "amount": "₹ 2,00,000",
+    "description": "Not stated",
+    "eligibility": "For SC Students",
+    "category": "Academic",
+    "level": "Engineering, Bachelors, Masters",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://scholarships.gov.in/",
+    "requirements": null
+  },
+  {
+    "name": "Nurturing Brilliance Cummins Scholarship 2025",
+    "provider": "Cummins India Foundation (CIF)",
+    "amount": "3,000/Sem",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Diploma, Professional courses",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://www.cummins.com/en/in/company/corporate-responsibility/cummins-india-foundation",
+    "requirements": null
+  },
+  {
+    "name": "Central Sector Scheme Of Scholarship 2025",
+    "provider": "Government Of India",
+    "amount": "₹ 20,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Medical, Bachelors, Masters, Professional courses",
+    "application_deadline": "31-10-2025",
+    "official_website": "https://scholarships.gov.in/",
+    "requirements": null
+  },
+  {
+    "name": "SOF Girl Child Scholarship 2025",
+    "provider": "Science Olympiad Foundation",
+    "amount": "₹ 5,000",
+    "description": "Not stated",
+    "eligibility": "For Girl Child",
+    "category": "Academic",
+    "level": "Class 1 to 6, Class 7 to 9, Class 10",
+    "application_deadline": "31-12-2025",
+    "official_website": "https://sofworld.org/",
+    "requirements": null
+  },
+  {
+    "name": "NICE Foundation National Scholarship Exam 2025",
+    "provider": "NICE Foundation",
+    "amount": "₹ 25,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 7 to 9, Class 10, Class 11, Class 12, Diploma, Bachelors",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://nicefoundation.com/",
+    "requirements": null
+  },
+  {
+    "name": "Karnataka Prize Money Scholarship 2025",
+    "provider": "Government Of Karnataka",
+    "amount": "₹ 35,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 12, Diploma, Engineering, Medical, Bachelors, Masters",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://ssp.karnataka.gov.in/",
+    "requirements": null
+  },
+  {
+    "name": "Central Sanskrit University Scholarship 2025",
+    "provider": "Central Sanskrit University Delhi",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 7 to 9, Class 10, Class 11, Class 12, Engineering, Bachelors, Masters",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://csu.nic.in/",
+    "requirements": null
+  },
+  {
+    "name": "IBF Scholarship 2025",
+    "provider": "Indiabulls Foundation",
+    "amount": "₹ 2,50,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "All",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://www.indiabullsfoundation.com/",
+    "requirements": null
+  },
+  {
+    "name": "Yashasvi Women Education And Skill Development Scheme 2025",
+    "provider": "JSP Foundation",
+    "amount": "Financial Assistance",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Class 11, Class 12, Bachelors, Masters",
+    "application_deadline": "31-12-2025",
+    "official_website": "https://jspfoundation.co.in/",
+    "requirements": null
+  },
+  {
+    "name": "Bunts Sangha Interest Free Loan Scholarship 2025",
+    "provider": "Bunts Sangha Bangalore",
+    "amount": "₹ 20,000",
+    "description": "Not stated",
+    "eligibility": "Not stated",
+    "category": "Academic",
+    "level": "Engineering, Medical, Masters",
+    "application_deadline": "31-03-2025",
+    "official_website": "https://buntssanghabangalore.org/",
+    "requirements": null
+  },
+  {
+    "name": "PRAGATI Scholarship Scheme for Girl Students",
+    "provider": "AICTE (Central Government)",
+    "amount": "Not stated",
+    "description": "A scholarship scheme for girl students pursuing technical education at the undergraduate or postgraduate level.",
+    "eligibility": "Girl students pursuing technical education (UG/PG).",
+    "category": "Government, Girls",
+    "level": "Undergraduate, Postgraduate",
+    "application_deadline": "31-10-2024",
+    "official_website": "https://scholarships.gov.in/",
+    "requirements": {
+      "documents": [
+        "Aadhaar Card",
+        "Fee Receipts",
+        "Academic Records",
+        "Income Certificate"
+      ],
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://scholarships.gov.in/"
+    }
+  },
+  {
+    "name": "SAKSHAM Scholarship Scheme for Specially Abled Students",
+    "provider": "AICTE (Central Government)",
+    "amount": "Not stated",
+    "description": "A scholarship scheme for specially-abled students pursuing technical education at the undergraduate or postgraduate level.",
+    "eligibility": "Specially-abled students pursuing technical education (UG/PG).",
+    "category": "Government, Differently-abled",
+    "level": "Undergraduate, Postgraduate",
+    "application_deadline": "31-10-2024",
+    "official_website": "https://scholarships.gov.in/",
+    "requirements": {
+      "documents": [
+        "Aadhaar Card",
+        "Fee Receipts",
+        "Academic Records",
+        "Income Certificate",
+        "Disability Certificate"
+      ],
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://scholarships.gov.in/"
+    }
+  },
+  {
+    "name": "AICTE – SWANATH Scholarship Scheme",
+    "provider": "AICTE (Central Government)",
+    "amount": "Not stated",
+    "description": "Scholarship for students from specific vulnerable groups such as orphans, children of parents who died due to COVID-19, or wards of armed forces/paramilitary forces martyred in action, pursuing technical education.",
+    "eligibility": "Orphans, children of parents who died due to COVID-19, or wards of armed forces/paramilitary forces martyred in action, pursuing technical education.",
+    "category": "Government, Vulnerable groups",
+    "level": "Undergraduate, Postgraduate",
+    "application_deadline": "31-10-2024",
+    "official_website": "https://scholarships.gov.in/",
+    "requirements": {
+      "documents": [
+        "Aadhaar Card",
+        "Fee Receipts",
+        "Academic Records",
+        "Income Certificate",
+        "Relevant certificates for orphan/COVID-19/martyr status"
+      ],
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://scholarships.gov.in/"
+    }
+  },
+  {
+    "name": "PMSSS (Prime Minister's Special Scholarship Scheme) for students from Jammu and Kashmir",
+    "provider": "AICTE (Central Government)",
+    "amount": "Not stated",
+    "description": "A special scholarship scheme for students from Jammu and Kashmir to pursue higher education outside J&K.",
+    "eligibility": "Students from Jammu and Kashmir pursuing higher education.",
+    "category": "Government, Regional",
+    "level": "Undergraduate, Postgraduate",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.aicte-jk-scholarship.gov.in/",
+    "requirements": {
+      "documents": [
+        "Aadhaar Card",
+        "Fee Receipts",
+        "Academic Records",
+        "Domicile Certificate of J&K"
+      ],
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://www.aicte-jk-scholarship.gov.in/"
+    }
+  },
+  {
+    "name": "PRERANA Post Matric Scholarship for ST/SC/OBC/SEBC/EBC Communities",
+    "provider": "Karnataka State Government",
+    "amount": "Not stated",
+    "description": "Post-matric scholarship for students belonging to Scheduled Tribes (ST), Scheduled Castes (SC), Other Backward Classes (OBC), Socially and Educationally Backward Classes (SEBC), and Economically Backward Classes (EBC) communities in Karnataka.",
+    "eligibility": "Residents of Karnataka, belonging to ST/SC/OBC/SEBC/EBC communities, pursuing post-matriculation courses.",
+    "category": "Government, Caste/Community-based",
+    "level": "Post-matric (Undergraduate, Postgraduate)",
+    "application_deadline": "Not stated",
+    "official_website": "https://karepass.cgg.gov.in/",
+    "requirements": {
+      "documents": [
+        "Aadhaar Card",
+        "Fee Receipts",
+        "Academic Records",
+        "Caste Certificate",
+        "Income Certificate"
+      ],
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://karepass.cgg.gov.in/"
+    }
+  },
+  {
+    "name": "KMDC (Karnataka Minorities Development Corporation) Scholarship for minority students",
+    "provider": "Karnataka Minorities Development Corporation (KMDC)",
+    "amount": "Not stated",
+    "description": "Scholarship for students belonging to minority communities in Karnataka.",
+    "eligibility": "Residents of Karnataka, belonging to minority communities, pursuing education.",
+    "category": "Government, Minority",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://kmdc.karnataka.gov.in/",
+    "requirements": {
+      "documents": [
+        "Aadhaar Card",
+        "Fee Receipts",
+        "Academic Records",
+        "Minority Certificate",
+        "Income Certificate"
+      ],
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://kmdc.karnataka.gov.in/"
+    }
+  },
+  {
+    "name": "Chief Minister Raitha Vidyanidhi Programme",
+    "provider": "Karnataka State Government",
+    "amount": "Not stated",
+    "description": "A program providing scholarships for children of farmers in Karnataka.",
+    "eligibility": "Children of farmers in Karnataka, pursuing education.",
+    "category": "Government, Farmer's children",
+    "level": "Not stated",
+    "application_deadline": "Not stated",
+    "official_website": "https://ssp.karnataka.gov.in/",
+    "requirements": {
+      "documents": [
+        "Aadhaar Card",
+        "Academic Records",
+        "Farmer's ID/Land Records"
+      ],
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://ssp.karnataka.gov.in/"
+    }
+  },
+  {
+    "name": "Sitaram Jindal Foundation Scholarship",
+    "provider": "Sitaram Jindal Foundation",
+    "amount": "Rs. 1,400",
+    "description": "Scholarship for students pursuing various courses, including B.Tech and postgraduate studies.",
+    "eligibility": "B.Tech graduates or 11th-year postgraduates (as per source, typically broader for students pursuing B.Tech or higher).",
+    "category": "Private, Foundation",
+    "level": "Undergraduate, Postgraduate",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.sitaramjindalfoundation.org/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://www.sitaramjindalfoundation.org/"
+    }
+  },
+  {
+    "name": "Merit cum Means Scholarship for Professional and Technical Courses (Minorities)",
+    "provider": "Central Government (Ministry of Minority Affairs)",
+    "amount": "Rs. 40,000",
+    "description": "Provides financial assistance to meritorious and economically weaker students from minority communities (Muslim, Jain, Christian, Parsi, and Zoradrstrian) pursuing professional and technical courses.",
+    "eligibility": "Muslim, Jain, Christian, Parsi, and Zoradrstrian students pursuing professional and technical courses.",
+    "category": "Government, Minority, Merit-cum-Means",
+    "level": "Professional and Technical Courses (Undergraduate, Postgraduate)",
+    "application_deadline": "31-10-2024",
+    "official_website": "https://scholarships.gov.in/",
+    "requirements": {
+      "documents": [
+        "Aadhaar Card",
+        "Fee Receipts",
+        "Academic Records",
+        "Minority Certificate",
+        "Income Certificate"
+      ],
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://scholarships.gov.in/"
+    }
+  },
+  {
+    "name": "Scholarships for Top Class Education for Students with Disabilities",
+    "provider": "Central Government (Department of Empowerment of Persons with Disabilities)",
+    "amount": "Not stated",
+    "description": "Helps students with disabilities pursue top-class education, including engineering studies.",
+    "eligibility": "Students with disabilities pursuing top-class education (including engineering).",
+    "category": "Government, Differently-abled",
+    "level": "Undergraduate, Postgraduate",
+    "application_deadline": "31-10-2024",
+    "official_website": "https://scholarships.gov.in/",
+    "requirements": {
+      "documents": [
+        "Aadhaar Card",
+        "Fee Receipts",
+        "Academic Records",
+        "Disability Certificate",
+        "Income Certificate"
+      ],
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://scholarships.gov.in/"
+    }
+  },
+  {
+    "name": "Prime Minister's Scholarship Scheme for Central Armed Police Forces and Assam Rifles (PMSS)",
+    "provider": "Central Government (Ministry of Home Affairs)",
+    "amount": "Not stated",
+    "description": "Provides financial assistance to the wards of serving or ex-servicemen of the Central Armed Police Forces and Assam Rifles to pursue professional courses like engineering.",
+    "eligibility": "Wards of serving/ex-servicemen of CAPF & Assam Rifles, pursuing professional courses (including engineering).",
+    "category": "Government, Armed Forces Wards",
+    "level": "Professional Courses (Undergraduate, Postgraduate)",
+    "application_deadline": "31-10-2024",
+    "official_website": "https://scholarships.gov.in/",
+    "requirements": {
+      "documents": [
+        "Aadhaar Card",
+        "Fee Receipts",
+        "Academic Records",
+        "Service Certificate of Parent"
+      ],
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://scholarships.gov.in/"
+    }
+  },
+  {
+    "name": "UGC National Scholarship for Post Graduate Studies",
+    "provider": "UGC (Central Government)",
+    "amount": "Not stated",
+    "description": "Scholarship for students pursuing postgraduate studies.",
+    "eligibility": "Students pursuing postgraduate studies.",
+    "category": "Government",
+    "level": "Postgraduate",
+    "application_deadline": "Not stated",
+    "official_website": "https://scholarships.gov.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": "Maintain academic performance",
+      "income_limit": "₹2.5 lakhs per annum",
+      "application_portal": "https://scholarships.gov.in/"
+    }
+  },
+  {
+    "name": "Foundation For Excellence Scholarship Program",
+    "provider": "Foundation For Excellence (FFE)",
+    "amount": "Not stated",
+    "description": "The Foundation For Excellence (FFE) provides financial support to bright and deserving students from financially constrained backgrounds who have performed exceptionally well in state and national level entrance exams. The program primarily focuses on students pursuing professional degree courses in Technology, Engineering, Medicine, and Law. Beyond financial aid, FFE also offers training, mentorship, and advice from its network of donors and alumni. Eligibility is based on academic performance and family income, irrespective of caste, community, gender, or religion.",
+    "eligibility": "Applicants must be first-year students pursuing B.E./B.Tech, Integrated 5-Year Dual-Degree M.Tech, MBBS, or LLB courses. They must have passed their Higher Secondary / Pre-University / Intermediate / CBSE/ISC or equivalent board qualifying examination after 2022. Admission to the professional degree course must be based on merit rank awarded at state or national level entrance exams or through a state-level counselling process. Diploma students admitted to B.E., B.Tech courses on a lateral basis, B.Arch, and BDS students are not eligible. Gross family income must be less than Rs 3.00 Lacs per annum. Preference is given to applicants who are the first graduates in their family.",
+    "category": "Merit-cum-Means",
+    "level": "Undergraduate",
+    "application_deadline": "Not stated",
+    "official_website": "https://ffe.org/scholarships/",
+    "requirements": {
+      "documents": [
+        "XII Marksheet",
+        "Entrance Rank Certificate",
+        "Counselling Letter For Seat Allotment",
+        "Family Income Certificate Or Salary Slip (For 3 Months) Or IT Return Form",
+        "E-Aadhaar Or Scanned Copy Of Your Original Aadhaar",
+        "Tuition/Hostel/Mess Paid Receipts",
+        "Bank Passbook Copy For Bank Account Details Confirmation",
+        "Bonafide certificate issued by college",
+        "Fee Structure for the course issued by College",
+        "Parent’s or Guardian’s Declaration",
+        "For Retirees/Pensioners: Pension statement, documents showing official status/designation, gross salary drawn at retirement, employing organization. If retired under VRS, reasons for retirement and lump-sum benefits received.",
+        "For Business/Self-employed: Income certificate from government authority or income tax return, details of nature and size of business.",
+        "For Agriculturists/Farmers/Cultivators: Income certificate from recognized authority, details of nature and size of landholding, crops grown, wet/dry land irrigation."
+      ],
+      "gpa_or_marks": "Specific entrance exam rank requirements vary by course and state:\n- Engineering & Technology (BE, B Tech): JEE (Main) Rank up to 90,000 (Overall All India General/Common Merit Rank) for IITs, NITs, and specific states; JEE (Advanced) up to 20,000 (General Category) for IITs. State-specific ranks range from 500 to 6,000.\n- Medicine (MBBS): NEET Rank up to 40,000 (Overall All India General/Common Merit Rank).\n- 5 Year Integrated Law: CLAT/MH CET Law up to 3,000; other state/university specific law entrance ranks from 150 to 1,000.",
+      "income_limit": "Less than Rs 3.00 Lacs per annum (Gross family income)",
+      "application_portal": "https://ffe.org/scholarships/"
+    }
+  },
+  {
+    "name": "Legrand Empowering Scholarship Program 2025-26",
+    "provider": "Group Legrand India",
+    "amount": "General Category: 60% of course fees, up to INR 60,000 per year. Special Category: 80% of course fees, up to INR 1,00,000 per year. Scholarship benefit is provided until the completion of the course, based on academic performance.",
+    "description": "A social initiative by Group Legrand India to provide financial support to meritorious girls, differently-abled girls, Covid-affected students, LGBTQ+ students, and students with single parents or those who are orphans, to help them pursue higher education in India. The program also includes mentorship support.",
+    "eligibility": "Open for girl students across India. Applicants must have secured admission in B.Tech., B.E., B.Arch., B.B.A., B.Com., or B.Sc. degrees in India. Applicants must have passed Class 12 in the year 2024–25. \n\nGeneral Category: Minimum 70% marks in Class 10 and 12 examinations. Annual family income must be less than INR 5,00,000.\n\nSpecial Category: Open to differently-abled girl students, LGBTQ+ students, Covid-affected students, and students with single parents or orphans. Minimum 60% marks in Class 10 and 12 examinations (exceptions may be considered). Annual family income must be less than INR 5,00,000.",
+    "category": "Merit-based, Financial Need, Diversity, STEM, Commerce, Management",
+    "level": "Undergraduate",
+    "application_deadline": "Not stated",
+    "official_website": "https://legrandscholarship.co.in/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": "General Category: Minimum 70% in Class 10 and 12. Special Category: Minimum 60% in Class 10 and 12 (exceptions possible).",
+      "income_limit": "Less than INR 5,00,000 annual family income.",
+      "application_portal": "https://www.buddy4study.com/page/legrand-empowering-scholarship-program"
+    }
+  },
+  {
+    "name": "Swami Dayanand India Scholarships 2025-26",
+    "provider": "Swami Dayanand Education Foundation",
+    "amount": "Up to ₹50,000 per year",
+    "description": "Aims to support academically brilliant and financially underprivileged students pursuing professional degree programs in engineering, medicine, architecture, and related fields across India. Designed to empower exceptional talent facing financial constraints—ensuring they have the resources to pursue and successfully complete their higher education. 30% of the total scholarships are reserved for female students.",
+    "eligibility": "Only for B.Tech. and MBBS undergraduate students. Only first-year students are eligible to apply. Applicants must have secured a minimum of 80% marks in their Class 12 examinations. The annual family income should be less than ₹12 lakhs. Candidates must have cleared the JEE or NEET exam in the same year (Students who took a drop year are not eligible). Students from agricultural backgrounds must submit complete details along with supporting documents. Preference will be given to students who studied in government schools. 30% of the scholarships are reserved for female applicants.",
+    "category": "Merit-cum-Means, Professional/Technical Education",
+    "level": "Undergraduate",
+    "application_deadline": "30-09-2025",
+    "official_website": "https://www.swamidayanand.org/scholarship-india",
+    "requirements": {
+      "documents": [
+        "Latest photograph",
+        "Admission Letter or College ID card",
+        "10th and 12th Marksheets/Certificates",
+        "JEE/NEET Result Letter",
+        "Copy of Fee Receipts",
+        "Family Income Proof (Salary Certificate/Salary Slip/IT Return Form/Pension Copy)",
+        "Copy of Electricity Bill/Water Bill",
+        "Agricultural land documents (if parents are farmers)",
+        "BPL card (if applicable)",
+        "Photos of business premises (for shop owners)"
+      ],
+      "gpa_or_marks": "Minimum 80% marks in Class 12. (Renewal subject to maintaining a minimum 8 CGPA for Engineering courses and 65% for Medical courses.)",
+      "income_limit": "Less than ₹12 lakhs",
+      "application_portal": "https://www.swamidayanand.org/indiascholarship2025-26"
+    }
+  },
+  {
+    "name": "SDEF Girls Scholarship for Non-Technical UG Programs 2025-26",
+    "provider": "Swami Dayanand Education Foundation",
+    "amount": "Not stated",
+    "description": "Scholarship for female students pursuing non-technical undergraduate programs.",
+    "eligibility": "Female students pursuing Non-Technical Undergraduate Programs.",
+    "category": "Girls Scholarship, Non-Technical Undergraduate",
+    "level": "Undergraduate",
+    "application_deadline": "Not stated",
+    "official_website": "https://www.swamidayanand.org/girls-scholarship",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": null,
+      "income_limit": null,
+      "application_portal": "https://www.swamidayanand.org/girls-scholarship"
+    }
+  },
+  {
+    "name": "FFE Scholarship Program",
+    "provider": "Foundation For Excellence (FFE)",
+    "amount": "Not stated",
+    "description": "The FFE Scholarship Program provides financial assistance to academically brilliant students from financially constrained backgrounds in India, enabling them to pursue higher education in Engineering, Medical, and Law programs. Beyond scholarships, FFE also offers holistic support including employability skills training and mentorship.",
+    "eligibility": "Academically brilliant students from financially constrained backgrounds in India, pursuing professional courses such as Engineering, Medical, or Law. Applicants must have performed exceptionally well in state and national level entrance exams.",
+    "category": "Higher Education",
+    "level": "Undergraduate",
+    "application_deadline": "Not stated",
+    "official_website": "https://ffe.org/scholarships/",
+    "requirements": {
+      "documents": null,
+      "gpa_or_marks": "Performed exceptionally well in state and national level entrance exams",
+      "income_limit": "Financially constrained backgrounds (specific limit not stated)",
+      "application_portal": "https://ffe.org/scholarships/"
+    }
+  }
+]
