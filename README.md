@@ -12,9 +12,6 @@ Documentation references:
 - Gemini via `langchain-google-genai` and `GOOGLE_API_KEY`: ² ³
 - Tavily Python SDK (search/extract/crawl): ⁴
 
-(¹) :contentReference[oaicite:8]{index=8}  
-(²–³) :contentReference[oaicite:9]{index=9}  
-(⁴) :contentReference[oaicite:10]{index=10}
 
 ## Setup
 
